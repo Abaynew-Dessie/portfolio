@@ -19,7 +19,7 @@ export const projects = [
       'An e-commerce concept for showcasing cultural clothing, with product discovery and seller-side workflows.',
     note: 'Frontend built with mock data. Backend and API integration are in progress.',
     technologies: ['React', 'Tailwind CSS', 'JavaScript'],
-    image: '/images/projects/cultural-ecommerce.png',
+    image: '/images/projects/e-commerce.png',
     liveUrl: '',
     githubUrl: '',
   },

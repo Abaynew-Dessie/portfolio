@@ -12,7 +12,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-line bg-bg-deep py-24 pt-28 sm:py-28 sm:pt-36"
+      className="theme-dark relative overflow-hidden border-b border-line bg-bg-deep py-24 pt-28 sm:py-28 sm:pt-36"
     >
       <div
         aria-hidden="true"

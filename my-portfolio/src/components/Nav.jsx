@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { site } from '../data/site';
+import ThemeToggle from './ThemeToggle';
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -17,7 +18,7 @@ export default function Nav() {
       className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
         scrolled || open
           ? 'border-line bg-bg/90 backdrop-blur-xl'
-          : 'border-transparent bg-transparent'
+          : 'border-transparent bg-transparent theme-dark'
       }`}
     >
       <div className="container-x flex h-16 items-center justify-between sm:h-[82px]">
@@ -41,26 +42,30 @@ export default function Nav() {
           ))}
         </nav>
 
-        <a href="#contact" className="btn btn-primary hidden px-5 py-2.5 md:inline-flex">
-          Let&apos;s Connect
-        </a>
+        <div className="flex items-center gap-2 sm:gap-3">
+          <ThemeToggle />
 
-        <button
-          type="button"
-          onClick={() => setOpen((value) => !value)}
-          aria-expanded={open}
-          aria-controls="mobile-nav"
-          aria-label={open ? 'Close menu' : 'Open menu'}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink md:hidden"
-        >
-          <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={1.75} viewBox="0 0 24 24">
-            {open ? (
-              <path strokeLinecap="round" d="M6 6l12 12M18 6L6 18" />
-            ) : (
-              <path strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
-            )}
-          </svg>
-        </button>
+          <a href="#contact" className="btn btn-primary hidden px-5 py-2.5 md:inline-flex">
+            Let&apos;s Connect
+          </a>
+
+          <button
+            type="button"
+            onClick={() => setOpen((value) => !value)}
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            aria-label={open ? 'Close menu' : 'Open menu'}
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink md:hidden"
+          >
+            <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={1.75} viewBox="0 0 24 24">
+              {open ? (
+                <path strokeLinecap="round" d="M6 6l12 12M18 6L6 18" />
+              ) : (
+                <path strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
+              )}
+            </svg>
+          </button>
+        </div>
       </div>
 
       {open && (

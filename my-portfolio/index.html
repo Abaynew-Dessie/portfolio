@@ -11,6 +11,16 @@
     <meta name="theme-color" content="#05070a" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
+    <script>
+      // Set the theme before paint. Dark is the default.
+      try {
+        var saved = localStorage.getItem('theme');
+        document.documentElement.dataset.theme = saved === 'light' ? 'light' : 'dark';
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    </script>
+
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Abaynew Dessie — Software Engineering Student" />
     <meta
