@@ -1,0 +1,26 @@
+export const projects = [
+  {
+    id: 'smart-school-system',
+    title: 'Smart School System',
+    category: 'School Management System',
+    description:
+      'A school management web application that organizes student registration and administrative review workflows end to end.',
+    note: 'Frontend built with sample data. Backend and API integration are in progress.',
+    technologies: ['React', 'CSS', 'JavaScript'],
+    image: '/images/projects/smart-school.png',
+    liveUrl: '',
+    githubUrl: '',
+  },
+  {
+    id: 'cultural-clothing-ecommerce',
+    title: 'Cultural Clothing E-commerce',
+    category: 'E-commerce Concept',
+    description:
+      'An e-commerce concept for showcasing cultural clothing, with product discovery and seller-side workflows.',
+    note: 'Frontend built with mock data. Backend and API integration are in progress.',
+    technologies: ['React', 'Tailwind CSS', 'JavaScript'],
+    image: '/images/projects/cultural-ecommerce.png',
+    liveUrl: '',
+    githubUrl: '',
+  },
+];

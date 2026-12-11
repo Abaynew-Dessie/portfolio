@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #080a0d;
+  --color-bg-deep: #05070a;
+  --color-surface: #0b0e13;
+  --color-surface-2: #10141b;
+  --color-line: #ffffff12;
+  --color-ink: #f2f5f9;
+  --color-muted: #94a3b8;
+  --color-accent: #3b82f6;
+  --color-accent-soft: #8fbcff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-ink antialiased;
+  }
+
+  ::selection {
+    background: rgb(59 130 246 / 0.35);
+    color: #fff;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1400px] px-6 sm:px-10 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[10px] uppercase tracking-[0.3em] text-accent sm:text-xs;
+  }
+
+  .section-title {
+    @apply mt-4 text-3xl font-black uppercase leading-[0.95] tracking-tight text-ink sm:text-5xl lg:text-6xl;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.14em] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/70 focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-[#04070d] hover:shadow-[0_0_30px_rgba(59,130,246,0.45)];
+  }
+
+  .btn-ghost {
+    @apply border border-line bg-surface text-ink hover:border-accent/50 hover:text-accent-soft;
+  }
+
+  .card {
+    @apply rounded-2xl border border-line bg-surface transition-colors duration-300;
+  }
+}
+
+@layer utilities {
+  .glow-soft {
+    box-shadow: 0 0 60px rgb(59 130 246 / 0.28);
+  }
+
+  .glow-line {
+    box-shadow: 0 0 14px rgb(59 130 246 / 0.55);
+  }
+}
