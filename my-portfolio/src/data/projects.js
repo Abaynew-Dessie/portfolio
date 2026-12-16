@@ -10,7 +10,7 @@ export const projects = [
     image: '/images/projects/smart-school.png',
     imageAspect: '1276 / 609',
     liveUrl: '',
-    githubUrl: '',
+    githubUrl: 'https://github.com/Abaynew-Dessie/smart_school_system',
   },
   {
     id: 'cultural-clothing-ecommerce',
@@ -23,6 +23,6 @@ export const projects = [
     image: '/images/projects/e-commerce.png',
     imageAspect: '1898 / 907',
     liveUrl: '',
-    githubUrl: '',
+    githubUrl: 'https://github.com/Abaynew-Dessie/Nile_E-commernce',
   },
 ];
