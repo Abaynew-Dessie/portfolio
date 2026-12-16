@@ -1,6 +1,9 @@
 {
   "name": "portfolio-root",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "npm --prefix my-portfolio run dev",
     "build": "npm --prefix my-portfolio install --include=dev && npm --prefix my-portfolio run build",
