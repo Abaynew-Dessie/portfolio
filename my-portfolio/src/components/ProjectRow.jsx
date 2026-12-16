@@ -89,7 +89,7 @@ export default function ProjectRow({ project, index }) {
                     alt={`${project.title} preview`}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-contain transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+                    className={`h-full w-full transition-transform duration-700 ease-out group-hover:scale-[1.05] ${project.imageFit === 'cover' ? 'object-cover object-top' : 'object-contain'}`}
                     fallback={
                       <div className="flex h-full w-full flex-col items-center justify-center gap-3">
                         <svg
@@ -213,7 +213,7 @@ export default function ProjectRow({ project, index }) {
                 rel="noopener noreferrer"
                 className="group/link inline-flex items-center gap-2 text-sm font-semibold text-ink transition-colors hover:text-accent-soft focus-visible:outline-none focus-visible:text-accent"
               >
-                {project.liveUrl ? 'View Project' : 'View Code on GitHub'}
+                {project.linkLabel ?? (project.liveUrl ? 'View Project' : 'View Code on GitHub')}
                 <span
                   aria-hidden="true"
                   className="transition-transform duration-300 group-hover/link:translate-x-1"
