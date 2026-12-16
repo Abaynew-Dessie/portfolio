@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm --prefix my-portfolio install --include=dev",
+  "buildCommand": "npm --prefix my-portfolio run build",
+  "outputDirectory": "my-portfolio/dist"
+}
